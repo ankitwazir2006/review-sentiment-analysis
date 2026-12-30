@@ -7,7 +7,7 @@ A full-stack web app that turns raw customer reviews into structured sentiment d
 ### 1. Add reviews
 Choose a month, then paste reviews or upload a PDF.
 
-![Upload screen](docs/upload.png)
+![Upload screen](review-analyzer/docs/upload.png)
 
 ### 2. Check the results
 Edit ratings, sentiment and reactions, or delete rows before saving.
