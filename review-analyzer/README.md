@@ -2,8 +2,23 @@
 
 A full-stack web app that turns raw customer reviews into structured sentiment data using an LLM, lets you review and edit every row before saving, stores approved reviews in SQLite, and visualizes monthly trends with interactive charts.
 
-![Review Sentiment Analyzer screenshot](docs/screenshot-placeholder.png)
-<!-- Replace docs/screenshot-placeholder.png with a real screenshot once captured. -->
+## Screenshots
+
+### 1. Add reviews
+Choose a month, then paste reviews or upload a PDF.
+
+![Upload screen](docs/upload.png)
+
+### 2. Check the results
+Edit ratings, sentiment and reactions, or delete rows before saving.
+
+![Preview results](docs/preview.png)
+
+### 3. Track trends
+Compare sentiment across months and explore reactions.
+
+![Dashboard](docs/dashboard.png)
+
 
 ## What It Does
 
